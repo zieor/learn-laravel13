@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+p{
+    color: #4b0600;
+}
+
+.card{
+    display: flex;
+    gap: 20px;
+    min-width: 670px;
+}
+
+.card:first-of-type{
+    font-weight: bold;
+}
+
+.card > div:first-child{
+    width: 70px;
+}
+.card > div:nth-child(2){
+    width: 100px;
+}
+.card > div:nth-child(3){
+    width: 50px;
+}
+.card > div:nth-child(4){
+    width: 50px;
+}
+.card > div:nth-child(5){
+    width: 150px;
+}
+.card > div:last-child{
+    width: 200px;
+}
+
+.red{
+    text-decoration-color: #4b0600;
+}
+
+
